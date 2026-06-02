@@ -2,32 +2,38 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        .parent-div{
-            border: 2px;
-            width: 50vw;
-            display: grid;
-            grid-template-columns: repeat(3,100px);
-            grid-template-rows: repeat(3,100px)
-        }
-        .parent-div div{
-            border: 2px solid green;
-        }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe — Neon Showdown</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="parent-div">
-        <div></div>
-        <div></div>
-        <div></div>
-        <div></div>
-        <div></div>
-        <div></div>
-        <div></div>
-        <div></div>
-        <div></div>
+    <div class="container">
+        <h1>Tic Tac Toe</h1>
+        <p class="subtitle">A classic neon showdown</p>
+        
+        <div class="status-box">
+            <span id="status" class="x-turn">Player X's Turn</span>
+        </div>
+
+        <div class="parent-div">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <button id="reset-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21.5 2v6h-6"></path>
+                <path d="M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+            </svg>
+            Reset Game
+        </button>
     </div>
 
     <script src="script.js"></script>
